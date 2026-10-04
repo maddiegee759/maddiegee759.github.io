@@ -9,14 +9,14 @@
 }
 
 :root {
-    --off-white: #f0f0f0;
+    --off-white: #e8e8e8;
     --light-grey: #e1e0e0;
     --dark-purple: #6d3e94;
     --black: #000;
 }
 
 body {
-    background-color: var(--light-grey);
+    background-color: var(--off-white);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -143,7 +143,7 @@ body {
 /*p start*/
 p {
     font-family: 'Lato';
-    background-color: var(--off-white);
+    /*background-color: var(--off-white);*/
     margin: 0px;
 }
 /*p end*/
@@ -170,7 +170,6 @@ p {
 }
 
 .grid-item {
-    /* NEED MORE PADDING */
     padding: 30px 50px 30px 50px;
     background-color: var(--off-white);
     margin: auto;
@@ -220,7 +219,7 @@ a:active {
 }
 
 .container2 {
-    background-color: #dedede;
+/*    background-color: var(--off-white);*/
     margin: 0px;
     position: relative;
     width: 100%;
@@ -452,11 +451,29 @@ summary::-webkit-details-marker {
 
     .grid-item table {
         width: 100%;
-        table-layout: fixed;
+        table-layout: auto;
+    }
+
+    .grid-item tr {
+        display: flex;
+        align-items: center;
+    }
+
+    .grid-item td:first-child {
+        flex: 0 0 auto;
+        padding-right: 6px;
+    }
+
+    .grid-item td:last-child {
+        min-width: 0;
     }
 
     .grid-item td:last-child {
         overflow-wrap: anywhere;
+    }
+
+    .grid-item td:last-child strong {
+        white-space: nowrap;
     }
 
     .container2 {
